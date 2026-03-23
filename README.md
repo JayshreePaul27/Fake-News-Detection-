@@ -25,3 +25,13 @@ python app.py
 
 ## 👩‍💻 Author
 Jayshree Paul
+
+
+---
+
+## 2. Add “Model Used”
+👉 Shows your ML knowledge
+
+```markdown
+## 📊 Model Used
+- Passive Aggressive Classifier
